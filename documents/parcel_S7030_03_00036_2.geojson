@@ -1,0 +1,74 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "ParcelNo": "S7030-03-00036-2",
+        "PID": 262183,
+        "taxpayer": "LANCASTER, TATIANA  & TANNER LANCASTER",
+        "mailing_addr1": "4948 LAKESIDE DR",
+        "mailing_addr2": "",
+        "mailing_addr3": "",
+        "mailing_addr_city": "LANGLEY",
+        "mailing_addr_state": "WA",
+        "mailing_addr_zip": "98260",
+        "physical_addr": "4948 LAKESIDE DR",
+        "physical_addr_city": "LANGLEY",
+        "physical_addr_state": "WA",
+        "physical_addr_zip": "98260",
+        "assessed_value": 602567,
+        "market_value": 602567,
+        "improvement_value": 282567,
+        "land_value": 320000,
+        "property_land_use_code": "11",
+        "legal_acreage": 1.63,
+        "GIS_Acres": 1.61947996,
+        "exemptions": null,
+        "water_source": "Goss Lake Park Community (A)",
+        "smartgov_url": "https://co-island-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/e6d53149-1fcb-4a5e-ab68-d3b398419981",
+        "appraisal_year": 2026,
+        "OBJECTID_1": 17776
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -122.47989451641297,
+              48.03371449511077
+            ],
+            [
+              -122.47944526946057,
+              48.03381857231387
+            ],
+            [
+              -122.47938437121611,
+              48.03328207285614
+            ],
+            [
+              -122.4792944728593,
+              48.03249006914478
+            ],
+            [
+              -122.47927383082046,
+              48.03230821667667
+            ],
+            [
+              -122.4798691799572,
+              48.03233815684206
+            ],
+            [
+              -122.47994214213838,
+              48.03370224345576
+            ],
+            [
+              -122.47989451641297,
+              48.03371449511077
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

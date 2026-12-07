@@ -1,0 +1,247 @@
+{
+  "displayFieldName": "ParcelNo",
+  "fieldAliases": {
+    "ParcelNo": "ParcelNo",
+    "PID": "PID",
+    "taxpayer": "taxpayer",
+    "mailing_addr1": "mailing_addr1",
+    "mailing_addr2": "mailing_addr2",
+    "mailing_addr3": "mailing_addr3",
+    "mailing_addr_city": "mailing_addr_city",
+    "mailing_addr_state": "mailing_addr_state",
+    "mailing_addr_zip": "mailing_addr_zip",
+    "physical_addr": "physical_addr",
+    "physical_addr_city": "physical_addr_city",
+    "physical_addr_state": "physical_addr_state",
+    "physical_addr_zip": "physical_addr_zip",
+    "assessed_value": "assessed_value",
+    "market_value": "market_value",
+    "improvement_value": "improvement_value",
+    "land_value": "land_value",
+    "property_land_use_code": "property_land_use_code",
+    "legal_acreage": "legal_acreage",
+    "GIS_Acres": "GIS_Acres",
+    "exemptions": "exemptions",
+    "water_source": "Water Source",
+    "smartgov_url": "SmartGov Link",
+    "appraisal_year": "appraisal_year",
+    "OBJECTID_1": "OBJECTID_1"
+  },
+  "geometryType": "esriGeometryPolygon",
+  "spatialReference": {
+    "wkid": 4326,
+    "latestWkid": 4326
+  },
+  "fields": [
+    {
+      "name": "ParcelNo",
+      "type": "esriFieldTypeString",
+      "alias": "ParcelNo",
+      "length": 50
+    },
+    {
+      "name": "PID",
+      "type": "esriFieldTypeInteger",
+      "alias": "PID"
+    },
+    {
+      "name": "taxpayer",
+      "type": "esriFieldTypeString",
+      "alias": "taxpayer",
+      "length": 250
+    },
+    {
+      "name": "mailing_addr1",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr1",
+      "length": 120
+    },
+    {
+      "name": "mailing_addr2",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr2",
+      "length": 60
+    },
+    {
+      "name": "mailing_addr3",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr3",
+      "length": 60
+    },
+    {
+      "name": "mailing_addr_city",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr_city",
+      "length": 50
+    },
+    {
+      "name": "mailing_addr_state",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr_state",
+      "length": 50
+    },
+    {
+      "name": "mailing_addr_zip",
+      "type": "esriFieldTypeString",
+      "alias": "mailing_addr_zip",
+      "length": 5
+    },
+    {
+      "name": "physical_addr",
+      "type": "esriFieldTypeString",
+      "alias": "physical_addr",
+      "length": 88
+    },
+    {
+      "name": "physical_addr_city",
+      "type": "esriFieldTypeString",
+      "alias": "physical_addr_city",
+      "length": 30
+    },
+    {
+      "name": "physical_addr_state",
+      "type": "esriFieldTypeString",
+      "alias": "physical_addr_state",
+      "length": 2
+    },
+    {
+      "name": "physical_addr_zip",
+      "type": "esriFieldTypeString",
+      "alias": "physical_addr_zip",
+      "length": 10
+    },
+    {
+      "name": "assessed_value",
+      "type": "esriFieldTypeDouble",
+      "alias": "assessed_value"
+    },
+    {
+      "name": "market_value",
+      "type": "esriFieldTypeDouble",
+      "alias": "market_value"
+    },
+    {
+      "name": "improvement_value",
+      "type": "esriFieldTypeDouble",
+      "alias": "improvement_value"
+    },
+    {
+      "name": "land_value",
+      "type": "esriFieldTypeDouble",
+      "alias": "land_value"
+    },
+    {
+      "name": "property_land_use_code",
+      "type": "esriFieldTypeString",
+      "alias": "property_land_use_code",
+      "length": 10
+    },
+    {
+      "name": "legal_acreage",
+      "type": "esriFieldTypeDouble",
+      "alias": "legal_acreage"
+    },
+    {
+      "name": "GIS_Acres",
+      "type": "esriFieldTypeDouble",
+      "alias": "GIS_Acres"
+    },
+    {
+      "name": "exemptions",
+      "type": "esriFieldTypeString",
+      "alias": "exemptions",
+      "length": 100
+    },
+    {
+      "name": "water_source",
+      "type": "esriFieldTypeString",
+      "alias": "Water Source",
+      "length": 255
+    },
+    {
+      "name": "smartgov_url",
+      "type": "esriFieldTypeString",
+      "alias": "SmartGov Link",
+      "length": 200
+    },
+    {
+      "name": "appraisal_year",
+      "type": "esriFieldTypeInteger",
+      "alias": "appraisal_year"
+    },
+    {
+      "name": "OBJECTID_1",
+      "type": "esriFieldTypeOID",
+      "alias": "OBJECTID_1"
+    }
+  ],
+  "features": [
+    {
+      "attributes": {
+        "ParcelNo": "S7030-03-00036-2",
+        "PID": 262183,
+        "taxpayer": "LANCASTER, TATIANA  & TANNER LANCASTER",
+        "mailing_addr1": "4948 LAKESIDE DR",
+        "mailing_addr2": "",
+        "mailing_addr3": "",
+        "mailing_addr_city": "LANGLEY",
+        "mailing_addr_state": "WA",
+        "mailing_addr_zip": "98260",
+        "physical_addr": "4948 LAKESIDE DR",
+        "physical_addr_city": "LANGLEY",
+        "physical_addr_state": "WA",
+        "physical_addr_zip": "98260",
+        "assessed_value": 602567,
+        "market_value": 602567,
+        "improvement_value": 282567,
+        "land_value": 320000,
+        "property_land_use_code": "11",
+        "legal_acreage": 1.63,
+        "GIS_Acres": 1.61947996,
+        "exemptions": null,
+        "water_source": "Goss Lake Park Community (A)",
+        "smartgov_url": "https://co-island-wa.smartgovcommunity.com/Parcels/ParcelDetail/Index/e6d53149-1fcb-4a5e-ab68-d3b398419981",
+        "appraisal_year": 2026,
+        "OBJECTID_1": 17776
+      },
+      "geometry": {
+        "rings": [
+          [
+            [
+              -122.47989451641297,
+              48.03371449511077
+            ],
+            [
+              -122.47944526946057,
+              48.03381857231387
+            ],
+            [
+              -122.47938437121611,
+              48.03328207285614
+            ],
+            [
+              -122.4792944728593,
+              48.03249006914478
+            ],
+            [
+              -122.47927383082046,
+              48.03230821667667
+            ],
+            [
+              -122.4798691799572,
+              48.03233815684206
+            ],
+            [
+              -122.47994214213838,
+              48.03370224345576
+            ],
+            [
+              -122.47989451641297,
+              48.03371449511077
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}
